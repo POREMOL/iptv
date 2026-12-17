@@ -2,12 +2,12 @@
 #EXTINF:24,01.SUMIT SUTRADHAR
 #EXTVLCOPT:file-caching=1000
 https://lh3.googleusercontent.com/a-/AOh14GgYw1TXP8bmcIEPxcHp4dzqinMqXrP4iJHOKUOrow=s96-c-rg-br100
-#EXTINF:24,ALL CHANNEL
-#EXTVLCOPT:file-caching=1000
-https://iptv-org.github.io/iptv/index.m3u
 #EXTINF:24,saeidrahmanbd
 #EXTVLCOPT:file-caching=1000
 https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/IPTV-Playlist.m3u
+#EXTINF:24,01.Ayna OTT
+#EXTVLCOPT:file-caching=1000
+https://raw.githubusercontent.com/sm-monirulislam/AynaOTT_Auto_Update_Playlist/refs/heads/main/aynaott.m3u
 #EXTINF:24,18.Boishakhi
 #EXTVLCOPT:file-caching=1000
 https://boishakhi.sonarbanglatv.com/boishakhi/boishakhitv/index.m3u8
